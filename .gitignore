@@ -1,0 +1,13 @@
+/out/
+/testdata/
+*.exe
+*.pdb
+*.zip
+*.dat
+*.mp4
+*.user
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
